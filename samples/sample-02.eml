@@ -1,0 +1,99 @@
+Return-Path: <noreply@onmicrosoft-account-365.com>
+Delivered-To: vitima@example.com
+Received: from gateway.example.com (gateway.example.com [10.0.0.10])
+	by inbox-final.example.com with LMTP id 9Y2nF4LrM
+	for <vitima@example.com>; Wed, 14 May 2026 14:22:08 -0300 (BRT)
+Received: from onmicrosoft-account-365.com (vps-de-cherry.lol [198.18.0.42])
+	by gateway.example.com with ESMTP id 5RtML3
+	(version=TLSv1.2 cipher=ECDHE-RSA-AES256-GCM-SHA384)
+	for <vitima@example.com>; Wed, 14 May 2026 14:22:07 -0300
+Received: from [185.220.101.50] (helo=onmicrosoft-account-365.com)
+	by smtp-out.cherry-cloud.lol with esmtpsa (TLS1.2)
+	(envelope-from <noreply@onmicrosoft-account-365.com>)
+	id 6SvNX4 for <vitima@example.com>;
+	Wed, 14 May 2026 17:21:58 +0000
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+	d=onmicrosoft-account-365.com; s=default; t=1747242118;
+	h=From:To:Subject:Date:Message-ID:Content-Type:MIME-Version;
+	bh=YQwR8eK4kJzG6vPa9C2bN5sX3mD1tF4uH7sR2pE8mK0=;
+	b=Hd5R3vQ7nM2bP8fC4kL6tY9wE1aJ0sX5tV3uG7nW2pQ8mB4cD5xF6yH9iK1oL3rT4
+	 sU5vW6xY7zA8bC9dE0fG1hI2jK3lM4nN5oP6qR7sT8uV9wX0yZ1aB2cD3eF4gH5i
+DKIM-Filter: OpenDKIM Filter v2.11.0 smtp-out.cherry-cloud.lol 6SvNX4
+Authentication-Results: gateway.example.com;
+	spf=pass (gateway.example.com: domain of onmicrosoft-account-365.com
+	 designates 198.18.0.42 as permitted sender) smtp.mailfrom=noreply@onmicrosoft-account-365.com;
+	dkim=pass (signature was verified) header.d=onmicrosoft-account-365.com
+	 header.s=default header.b=Hd5R3vQ7;
+	dmarc=fail (p=NONE sp=NONE) header.from=microsoft.com
+From: "Microsoft 365 Security Team" <noreply@microsoft.com>
+Reply-To: <support-365@onmicrosoft-account-365.com>
+To: vitima@example.com
+Subject: Action Required: Verify your Microsoft 365 account within 24 hours
+Date: Wed, 14 May 2026 17:21:58 +0000
+Message-ID: <verify.20260514.6SvNX4@onmicrosoft-account-365.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="boundary_8473ab92"
+X-Mailer: Sendgrid-Custom-Mailer v2.3
+X-Originating-IP: [185.220.101.50]
+X-Priority: 1 (Highest)
+X-MSMail-Priority: High
+X-Spam-Score: 4.2
+X-Spam-Status: No, score=4.2 required=5.0 tests=DMARC_FAIL,FORGED_FROM,
+	HTML_MESSAGE,URI_HEX,SUBJ_URGENT
+
+--boundary_8473ab92
+Content-Type: text/plain; charset=UTF-8
+
+Dear User,
+
+Your Microsoft 365 account requires immediate verification due to
+unusual sign-in activity detected. Failure to verify within 24 hours
+will result in account suspension.
+
+Verify now: http://onmicrosoft-account-365.com/verify?id=8473ab92
+
+Microsoft 365 Security Team
+
+--boundary_8473ab92
+Content-Type: text/html; charset=UTF-8
+
+<html>
+<head><title>Microsoft 365 - Verify Account</title></head>
+<body style="font-family: 'Segoe UI', Arial, sans-serif; background-color: #f3f3f3;">
+<table width="600" align="center" cellpadding="0" cellspacing="0" style="background: white;">
+<tr><td style="padding: 20px; border-bottom: 1px solid #e1e1e1;">
+<img src="http://onmicrosoft-account-365.com/img/ms-logo.png"
+     alt="Microsoft" height="23">
+</td></tr>
+<tr><td style="padding: 30px;">
+<h2 style="color: #d83b01;">Action Required</h2>
+<p>Dear User,</p>
+<p>We detected unusual sign-in activity on your Microsoft 365 account
+from an unrecognized device:</p>
+<table style="background: #f9f9f9; padding: 15px; margin: 15px 0;">
+<tr><td><b>Location:</b> Lagos, Nigeria</td></tr>
+<tr><td><b>Device:</b> Unknown Linux Browser</td></tr>
+<tr><td><b>Time:</b> 14 May 2026, 17:15 UTC</td></tr>
+</table>
+<p>If this was not you, your account may be compromised. Please verify
+your identity within <b>24 hours</b> to avoid suspension.</p>
+<p align="center" style="margin: 30px 0;">
+<a href="http://onmicrosoft-account-365.com/verify?id=8473ab92"
+style="background: #0078d4; color: white; padding: 14px 40px;
+text-decoration: none; font-weight: bold;">Verify Account</a>
+</p>
+<p style="color: #666; font-size: 12px;">If the button does not work,
+copy and paste this link:<br>
+http://onmicrosoft-account-365.com/verify?id=8473ab92</p>
+<p>Thank you,<br>
+Microsoft 365 Security Team</p>
+</td></tr>
+<tr><td style="background: #f3f3f3; padding: 15px; font-size: 11px; color: #666;">
+This is a service email from Microsoft. Microsoft Corporation,
+One Microsoft Way, Redmond, WA 98052.
+</td></tr>
+</table>
+</body>
+</html>
+
+--boundary_8473ab92--

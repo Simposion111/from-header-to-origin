@@ -1,0 +1,14 @@
+# saídas de coleta / trabalho
+*.html
+*.jsonl
+*.tmp
+subs.txt
+resolved.txt
+web.txt
+certs.txt
+crt-*.txt
+favicon.ico
+evidencia*
+# sistema
+.DS_Store
+Thumbs.db

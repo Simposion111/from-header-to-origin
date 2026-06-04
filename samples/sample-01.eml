@@ -1,0 +1,80 @@
+Return-Path: <bounce@mail-srv02.suporte-bradzco.com>
+Delivered-To: vitima@example.com
+Received: from mx-internal.example.com (mx-internal.example.com [10.0.0.5])
+        by imap-cluster.example.com with LMTP id 8X4mE3KqL
+        for <vitima@example.com>; Mon, 12 May 2026 09:14:22 -0300 (BRT)
+Received: from mail-srv02.suporte-bradzco.com ([45.227.253.87])
+        by mx-internal.example.com with ESMTPS id 4ZqPL2
+        (version=TLSv1.3 cipher=TLS_AES_256_GCM_SHA384)
+        for <vitima@example.com>; Mon, 12 May 2026 09:14:21 -0300
+Received: from localhost (unknown [127.0.0.1])
+        by mail-srv02.suporte-bradzco.com (Postfix) with ESMTPA id 3KqL2
+        for <vitima@example.com>; Mon, 12 May 2026 12:14:15 +0000 (UTC)
+Authentication-Results: mx-internal.example.com;
+        spf=fail (mx-internal.example.com: domain of suporte-bradzco.com does not
+         designate 45.227.253.87 as permitted sender) smtp.mailfrom=bounce@mail-srv02.suporte-bradzco.com;
+        dkim=none (no signature);
+        dmarc=fail (p=REJECT sp=REJECT dis=NONE) header.from=bradesco.com.br
+From: "Bradesco Atendimento" <atendimento@bradesco.com.br>
+Reply-To: <suporte@suporte-bradzco.com>
+To: vitima@example.com
+Subject: [URGENTE] Sua conta sera bloqueada em 24h - confirme seus dados
+Date: Mon, 12 May 2026 12:14:15 +0000
+Message-ID: <20260512121415.3KqL2@mail-srv02.suporte-bradzco.com>
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+X-Mailer: PHPMailer 6.5.0 (https://github.com/PHPMailer/PHPMailer)
+X-Originating-IP: [45.227.253.87]
+
+<!DOCTYPE html>
+<html lang=3D"pt-BR">
+<head>
+  <meta charset=3D"UTF-8">
+  <title>Bradesco - Aviso de Seguranca</title>
+</head>
+<body style=3D"margin:0; padding:0; background-color:#f4f4f4; font-family:A=
+rial, Helvetica, sans-serif; color:#333333;">
+  <table width=3D"600" align=3D"center" cellpadding=3D"0" cellspacing=3D"0"=
+ style=3D"margin:20px auto; background:#ffffff;">
+    <tr>
+      <td style=3D"background-color:#cc092f; padding:20px; text-align:cente=
+r;">
+        <span style=3D"color:#ffffff; font-size:24px; font-weight:bold;">Br=
+adesco</span>
+      </td>
+    </tr>
+    <tr>
+      <td style=3D"padding:30px;">
+        <h2 style=3D"color:#cc092f; margin-top:0;">Aviso importante sobre a=
+ sua conta</h2>
+        <p>Prezado(a) cliente,</p>
+        <p>Detectamos uma tentativa de acesso n&atilde;o reconhecida &agrav=
+e; sua conta. Por motivos de seguran&ccedil;a, a sua conta ser&aacute; <str=
+ong>bloqueada em 24 horas</strong> caso os seus dados n&atilde;o sejam conf=
+irmados.</p>
+        <p>Para evitar o bloqueio, confirme os seus dados clicando no bot&a=
+tilde;o abaixo:</p>
+        <p style=3D"text-align:center; margin:30px 0;">
+          <a href=3D"https://suporte-bradzco.com/atualizar-cadastro?id=3D3K=
+qL2"
+             style=3D"background-color:#cc092f; color:#ffffff; padding:14px=
+ 28px; text-decoration:none; border-radius:4px; font-weight:bold; display:i=
+nline-block;">
+            Confirmar meus dados
+          </a>
+        </p>
+        <p style=3D"font-size:12px; color:#888888;">Se voc&ecirc; n&atilde;=
+o reconhece esta solicita&ccedil;&atilde;o, desconsidere este e-mail.</p>
+      </td>
+    </tr>
+    <tr>
+      <td style=3D"background-color:#efefef; padding:15px; text-align:cente=
+r; font-size:11px; color:#999999;">
+        &copy; 2026 Banco Bradesco S.A. &mdash; mensagem autom&aacute;tica,=
+ n&atilde;o responda.
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
